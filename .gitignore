@@ -1,0 +1,17 @@
+# PNG previews for review
+fig_preview/
+
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.bbl
+*.blg
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+main.pdf
+figures/Rplots.pdf
+
+# LibreOffice lock files
+~$*
