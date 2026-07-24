@@ -15,13 +15,14 @@
 \usepackage{caption}
 \usepackage{subcaption}
 \usepackage{enumitem}
+\usepackage{comment}
 
 \hypersetup{colorlinks=true, linkcolor=NavyBlue, citecolor=NavyBlue, urlcolor=NavyBlue}
 
 \onehalfspacing
 
 %  --  Title  -- 
-\title{\textbf{Heterogeneity in the Australian Tax System} \\ \bigskip \large Extended Abstract}
+\title{\textbf{Dynamic Heterogeneity in the Australian Tax System} \\ \bigskip \large Work in Progress}
 \author{Greg Kaplan\thanks{e61 Institute and University of Chicago.} \and Matthew Maltman\thanks{e61 Institute} \and Matt Nolan\thanks{e61 Institute.}}
 \date{May 2026}
 
@@ -31,7 +32,7 @@
 \vfill
 % =====================================================================
 \begin{abstract}
-\noindent Individuals with the same income can pay substantially different effective tax rates, both within a given year and over time. Using the universe of Australian tax returns from 2000 to 2023, we document both dimensions of tax heterogeneity. At the top of the distribution, capital gains treatment is the dominant source of variation. At the bottom, income volatility interacting with the tax-free threshold drives most of the dispersion: individuals moving in and out of work face systematically higher lifetime tax rates than those with stable earnings. Comparing observed outcomes to an income-averaged benchmark, we find that around 80 percent of taxpayers pay more under the current system than they would under smoothing, though changes in tax scales over the period have more than compensated around 20 percent of taxpayers. The progressive schedule provides partial insurance against income shocks, but its cost falls disproportionately on lower-income earners. We decompose the tax gap into contributions from lifecycle progression, idiosyncratic risk, and tax-system changes, showing that the interpretation of horizontal inequity depends on what is treated as ``volatility'' versus foreseeable lifecycle variation.
+\noindent Individuals with the same income can pay substantially different effective tax rates, both within a given year and over time. Using the universe of Australian tax returns from 2000 to 2023, we document both dimensions of tax heterogeneity. At the top of the distribution, capital gains treatment is the dominant source of variation. At the bottom, income volatility interacting with the tax-free threshold drives most of the dispersion: individuals moving in and out of work face systematically higher lifetime tax rates than those with stable earnings. Comparing observed outcomes to an income-averaged benchmark, we find that around 80 percent of taxpayers pay more under the current system than they would under smoothing under the current tax rates. However, if taxes rates were increased to maintain government revenue this would fall to 40 percent. The progressive schedule appears to most significantly increase tax rates for those with lower ten-year incomes. We decompose the tax gap into contributions from lifecycle progression, idiosyncratic risk, and tax-system changes, showing that the drivers of this variability in tax rates are diverse and vary across the income distribution.
 \end{abstract}
 
 \vfill
@@ -67,13 +68,20 @@ Understanding the sources of tax heterogeneity matters for several reasons:
 \item \textbf{Lifecycle fairness.} Individuals at the start of their careers face rising tax rates as they move up the progressive schedule, while those approaching retirement benefit from declining rates. Whether this lifecycle pattern represents good design or an unintended penalty on earnings growth depends on whether we view the tax base as annual income or lifetime income.
 \end{itemize}
 
+\section{Related Literature}
+
 Our paper connects to several strands of the literature.
 
-\paragraph{Progressivity as insurance.} \citet{HeathcoteStorViol2014} develop a framework with partial insurance against wage shocks, finding that approximately 39 percent of permanent shocks pass through to consumption. \citet{HeathcoteStorViol2017} characterise optimal progressivity analytically, showing the trade-off between insurance benefits and distortions to labour supply and skill investment. \citet{Choetal2024} use a BPP approach to estimate the consumption insurance provided by the progressive income tax scale using Australian survey data (the HILDA survey).
+\paragraph{Progressivity as insurance.} \citet{HeathcoteStorViol2014} develop a framework with partial insurance against wage shocks, finding that approximately 39 percent of permanent shocks pass through to consumption. \citet{HeathcoteStorViol2017} characterise optimal progressivity analytically, showing the trade-off between insurance benefits and distortions to labour supply and skill investment. In Australia, \citet{Choetal2024} use a BPP approach to estimate the consumption insurance provided by the progressive income tax scale using Australian survey data (the HILDA survey), while \citet{tin2023lifecycle} outlines the role family structure and government policy play in reducing measures of earnings risk in this data.
 
 \paragraph{Income volatility over the lifecycle.} The literature highlights that there is significant variability in income. \citet{MeghirPistaferri2004} decompose income dynamics into permanent and transitory components with ARCH effects, finding substantial heterogeneity in variance. However, such income variability is also a characteristic of labour earnings. \citet{GuvenOzkanSong2014} use US Social Security Administration data to show that earnings risk is characterised by greater left-skewness in recessions, where large drops become more likely while large gains become less likely. \citet{GuvenEtal2021} document that earnings changes are highly leptokurtic and negatively skewed, with both features varying substantially by age and prior earnings. \citet{Tinetal2025} illustrate similar earnings dynamics in Australia. \citet{StorTelmerYaron2004} show that inequality in both income and consumption increases with age, consistent with highly persistent income shocks accumulating over the lifecycle.
 
-\paragraph{Tax assessment periods and horizontal equity.} \citet{Vickrey1939, Vickrey1947} first identified the horizontal-equity problem created by annual assessment of a progressive tax and proposed cumulative lifetime averaging as the solution. \citet{Weinzierl2011} shows that age-dependent taxes, a step toward lifecycle assessment, capture over 60 percent of the welfare gains from fully dynamic optimal taxation. \citet{FarhiWerning2013} derive optimal dynamic taxes showing that the tax system should provide insurance against persistent shocks while accounting for information revealed over the lifecycle. %\citet{Kaplow2000} challenges whether horizontal equity has independent normative force, arguing it reduces to welfarist concerns -- but even under this view, understanding the sources of differential treatment is essential for evaluating the welfare properties of the system.
+\paragraph{Tax assessment periods and optimal tax.} \citet{Vickrey1939, Vickrey1947} first identified the horizontal-equity problem created by annual assessment of a progressive tax and proposed cumulative lifetime averaging as the solution. Averaging as a potential solution to this concern was illustrated in \citet{creedy1979income} using United Kingdom microdata. \citet{Weinzierl2011} shows that age-dependent taxes, a step toward lifecycle assessment, capture over 60 percent of the welfare gains from fully dynamic optimal taxation. \citet{FarhiWerning2013} derive optimal dynamic taxes showing that the tax system should provide insurance against persistent shocks while accounting for information revealed over the lifecycle. Most recently \citet{krueger2025taxes} use a quantitative life-cycle model of heterogeneous households with endogenous labor supply and idiosyncratic wage risks to compare the welfare effects of annual taxation to lifecycle taxation -- showing significant welfare gains from a lifecycle tax approach.\\ %\citet{Kaplow2000} challenges whether horizontal equity has independent normative force, arguing it reduces to welfarist concerns -- but even under this view, understanding the sources of differential treatment is essential for evaluating the welfare properties of the system.
+
+
+This paper focuses on the explaining how the progressive tax system in Australia between 2012-2022 compared to a system that \emph{averaged} out taxable income over the period. 
+
+Unlike prior studies that focus on how the tax-transfer system influences the variability in disposable income, our focus is on how the tax burden would vary if we assessed some forms of volatile income on a lifetime rather than annual basis.
 
 % =====================================================================
 
@@ -82,11 +90,11 @@ Our paper connects to several strands of the literature.
 
 We use the \textbf{Personal Longitudinal Integrated Data Asset (PLIDA)}, constructed by the Australian Bureau of Statistics. PLIDA links individual tax returns filed with the Australian Taxation Office (ATO) to Census, health, and other administrative records via a unique person identifier (a statistical linkage key). Our primary analysis uses the tax module, which contains the universe of personal income tax returns filed in Australia from the 1999--2000 financial year to 2022--23.
 
-For each individual--year observation, we observe: total taxable income and its components (wages, business income, investment income, capital gains, government transfers), tax offsets and deductions claimed, and net tax assessed. Demographic information (age, sex, occupation at the 4-digit ANZSCO level, marital status, and number of dependants) is available through linkage to Census and other administrative sources.
+For each individual--year observation, we observe: total taxable income and its components (wages, business income, investment income, capital gains, government transfers), tax offsets and deductions claimed, and net tax assessed. Demographic information (age, sex, occupation at the 4-digit ANZSCO level, marital status, and number of dependents) is available through linkage to Census and other administrative sources. From this we construct an approximation of \emph{nominal gross cash income} that is equal to taxable income plus an estimate of discounted taxable capital gains that are removed under the 50\% discount.
 
 Our estimation sample for the core results follows individuals who report positive taxable income in at least 8 of the 11 years from 2012 to 2022. This restriction ensures we observe a meaningful medium-run income trajectory while excluding individuals with minimal labour-force attachment over the period. For robustness and lifecycle analysis, we extend the window back to 2000, giving up to 24 years of panel data.
 
-\paragraph{Income-averaged benchmark.} We compute each individual's long-run average tax rate (ATR) as total tax paid divided by total taxable income over the relevant window. We compare this to a counterfactual ATR computed by allocating each individual's total real income evenly across years and applying the prevailing tax schedule in each year. The difference between observed and benchmark captures the extent to which income volatility, operating through the progressive schedule, translates into higher or lower lifetime tax rates relative to a hypothetical individual with the same total income earned smoothly.
+\paragraph{Income-averaged benchmark.} We compute each individual's long-run average tax rate (ATR) as total tax paid divided by total gross cash income over the relevant window. We compare this to a counterfactual ATR computed by allocating each individual's total income across years, subject to a smooth allocation rule, and applying the prevailing tax schedule in each year. The difference between observed and benchmark captures the extent to which income volatility, operating through the progressive schedule, translates into higher or lower lifetime tax rates relative to a hypothetical individual with the same total income earned smoothly.
 
 Figure~\ref{fig:context} provides context on the evolution of average tax rates across the income distribution and the concentration of tax payments over our sample period.
 
@@ -137,10 +145,12 @@ Across individuals with similar total income over 2012--2022, the dispersion in 
 \label{fig:dist_panel}
 \end{figure}
 
+Relative to the annual dispersion measures in \citet{KaplanMaltmanNolan2025}, the ten-year income measures have greater dispersion at low levels of income and less dispersion among higher income earners. This highlights the importance of longitudinal comparisons when considering the heterogeniety in tax rates paid.
+
 \newpage 
 \subsection{Income volatility is the dominant driver}
 
-A Shapley-value decomposition of the variance of long-run ATRs into components attributable to (i) income volatility and timing, (ii) Medicare levy interactions, (iii) tax offsets, (iv) select deductions, and (v) capital gains treatment reveals that income volatility accounts for essentially all of the variance at the bottom of the distribution (over 100 percent, offset by negative contributions from other factors) and remains the dominant factor through the 70th percentile. Only at the top of the distribution do capital gains treatment and deductions become quantitatively important (Figure~\ref{fig:decomp}).
+To understand what components of the tax system generate variability in average tax rates, we undertake a Shapley-value decomposition \citep{shorrocks2013decomposition}. This decomposition estimates the contribution to long-run ATRs of five components of the tax system: (i) income volatility and timing (progressivity of the tax scale), (ii) Medicare levy interactions, (iii) tax offsets, (iv) select deductions, and (v) capital gains treatment. The decomposition indicates that income volatility accounts for essentially all of the variance at the bottom of the distribution (over 100 percent, offset by negative contributions from other factors) and remains the dominant factor through the 70th percentile. Only at the top of the distribution do capital gains treatment and deductions become quantitatively important (Figure~\ref{fig:decomp}).
 
 \begin{figure}[ht]
 \centering
@@ -151,11 +161,11 @@ A Shapley-value decomposition of the variance of long-run ATRs into components a
 
 The mechanism is intuitive. For individuals earning near the tax-free threshold (\$18,200), modest year-to-year variation pushes them above the threshold in some years and below it in others. The convexity of the tax schedule means that the additional tax paid in high-income years exceeds the tax saved in low-income years, generating a systematic upward bias in average tax rates for volatile earners.
 
-\newpage
+This is not to say that the tax consequences of income variability are not important at the top of the income distribution -- instead such variability occurs through capital gains and is captured (and imperfectly compensated) by the capital gains tax discount. As we do not have access to transactional information (i.e. purchase and sales prices) or the holding period we are unable to apportion the variability between true income volatility, volatility induced by the discount, and volatility removed due to the discount. The averaging exercise the follows will apportion the full nominal capital gain, while continuing to attribute the discount to this source of income.
+
 \section{Income trajectories and horizontal equity}
 
-Interpreting the income-averaging results requires a clear understanding of what is being averaged. Averaging is not a neutral operation. It replaces an observed path of annual income with a counterfactual path, and that counterfactual embodies a judgement about which forms of variation should matter for tax purposes. In a growing economy there are at least four distinct objects that can be averaged away: inflation, aggregate real income growth, predictable lifecycle changes in earnings, and idiosyncratic risk or timing. These objects have different normative interpretations. Treating all of them as ``volatility''
-would overstate the extent to which the tax gap reflects risk; treating none of them as volatility would miss the horizontal-equity problem created by annual assessment.
+Interpreting the income-averaging results requires a clear understanding of what is being averaged. Averaging is not a neutral operation. It replaces an observed path of annual income with a counterfactual path, and that counterfactual embodies a judgement about which forms of variation should matter for tax purposes. In a growing economy there are at least four distinct objects that can be averaged away: inflation, aggregate real income growth, predictable lifecycle changes in earnings, and idiosyncratic risk or timing. These objects have different normative interpretations. Treating all of them as ``volatility'' would overstate the extent to which the tax gap reflects risk; treating none of them as volatility would miss the horizontal-equity problem created by annual assessment.
 
 Figure~\ref{fig:averaging-concepts} illustrates the issue with an example.\footnote{We construct a stylised income path with average real income of \$100,000 in 2025 prices. The lifecycle-preserving path is shaped to look more like an empirical wage profile: earnings rise steeply early in the working life and then flatten. The actual path adds mostly small mean-zero residual variation around that lifecycle profile, with a few larger events that can be read as job loss, care responsibilities, or a realised capital gain. The actual and lifecycle-preserving paths therefore have the same lifetime income. We then apply the 1999--00 resident tax scale to each path in Figure~\ref{fig:averaging-concepts}, with thresholds indexed by average economy-wide nominal income growth. This is the tax-system analogue of adjusting for bracket creep: thresholds rise with both prices and average real incomes, so a person whose income remains constant relative to the average taxpayer is not mechanically pushed into higher tax brackets. The benchmark tax rate is therefore the tax rate on the path that is constant relative to average income.} The same observed income path can be compared with several smooth alternatives. A constant-real-income benchmark removes aggregate growth, lifecycle shape, and shocks. A benchmark that is constant relative to average income keeps economy-wide income growth but removes person-specific lifecycle shape and shocks. A lifecycle-preserving benchmark keeps a predictable age or career profile and removes only deviations around that profile. Each comparison answers a different question.
 
@@ -194,33 +204,83 @@ The following empirical task is to separate these components, so that we can ask
 
 
 % =====================================================================
-\section{Measuring Sources of Income Volatility and insurance [To be completed]}
+\section{Using Averaging to Measure Sources of Income Volatility}
 
 The aggregate patterns documented above reflect the combination of several distinct mechanisms generating year-to-year income variation. Understanding these mechanisms matters because they differ in whether the resulting tax heterogeneity represents (i) an unintended cost of annual assessment, (ii) a valuable insurance function, or (iii) an efficient signal for behavioural adjustment.
 
 \begin{enumerate}[label=(\alph*)]
-\item \textbf{Lifecycle progression.} Earnings rise steeply in the 20s and 30s as workers accumulate human capital, plateau in the 40s and 50s, and decline toward retirement. This deterministic component moves individuals through progressive tax brackets in a predictable pattern. It is not ``risk'' in any meaningful sense, but rather a foreseeable trajectory, yet it generates differential tax treatment between individuals at different lifecycle stages with the same long-run income.
+\item \textbf{Lifecycle progression.} Earnings rise steeply in the 20s and 30s as workers accumulate human capital, plateau in the 40s and 50s, and decline toward retirement. This deterministic component moves individuals through progressive tax brackets in a predictable pattern. It is not ``risk'' but rather a foreseeables trajectory, yet it generates differential tax treatment between individuals at different lifecycle stages with the same long-run income.
 
 \item \textbf{Voluntary labour-force transitions.} Childbearing, parental leave, further study, career breaks, and transitions between full-time and part-time work generate large income swings. These are partially within the individual's control and may reflect deliberate lifecycle optimisation.
 
 \item \textbf{Involuntary shocks.} Job loss, firm closure, illness, disability, and relationship breakdown generate income drops outside the individual's control. The progressive schedule provides partial insurance against these shocks, and this is where the insurance interpretation of progressivity is most compelling. But the cost is that individuals who experience more shocks pay more lifetime tax than otherwise-identical individuals.
 
-\item \textbf{Income composition and timing.} Capital gains, business income, and other lumpy income sources are inherently variable. An investment is made given an expected risky rate of return, which ends up being taxed at higher rates due to the progressive tax system. Furthermore, the annual assessment of these sources creates incentives for strategic timing, particularly around retirement, when individuals can realise accumulated gains in low-income years. The (prior) CGT discount partially addressed this for capital income, but no analogous mechanism exists for lumpy wage or business income.
+\item \textbf{Income composition and timing.} Capital gains, business income, and other lumpy income sources are inherently variable. An investment is made given an expected risky rate of return, which ends up being taxed at higher rates due to the progressive tax system. Furthermore, the annual assessment of these sources creates incentives for strategic timing, particularly around retirement, when individuals can realise accumulated gains in low-income years. Income averaging provisions have been implemented for farmer, entertainer, and previously capital gains income due to the perceived high degree of volatility for these income sources.
 \end{enumerate}
 
 The tax-free threshold plays a disproportionate role in generating tax heterogeneity at the bottom of the distribution. Because the threshold creates a kink in the tax schedule at \$18,200, individuals with average incomes near this level experience large swings in their effective tax rate from year to year. A secondary earner who moves in and out of the labour force, earning \$40,000 in working years and zero in non-working years, pays substantially more lifetime tax than an identical individual earning \$20,000 in every year, despite identical total lifetime earnings.
 
 \subsection{Volatility raises tax rates relative to a smooth-income benchmark}
 
-To quantify how much higher (or lower) tax rates are due to volatility, we compare observed ATRs to the income-averaged benchmark. Under smoothing, most taxpayers would pay less lifetime tax. Figure~\ref{fig:atr_reduction} shows that the reduction in long-run ATRs from smoothing is largest at the bottom of the distribution, exceeding 3 percentage points for individuals with average real income under \$50,000.
+To quantify how much higher (or lower) tax rates are due to volatility, we compare observed ATRs to the income-averaged benchmark. Under smoothing, most taxpayers would pay less lifetime tax. Figure~\ref{fig:atr_reduction} shows that the reduction in long-run ATRs from smoothing is largest at the bottom of the distribution, exceeding 3 percentage points for individuals with average real income under \$50,000. However, if the tax change was made revenue neutral -- by increasing all tax rates by 2ppts (on average) -- average tax rates would rise in the top-half of the long-run income distribution and fall in the bottom half of the distribution.\footnote{The revenue neutral system was calculated on a year-by-year basis -- such that, in the absence of behavioural responses, government tax revenue would be unchanged. This involved increasing all tax brackets in each year by a fixed amount in order to keep revenue in that year unchanged.}
 
+\newpage
 \begin{figure}[ht]
 \centering
-\includegraphics[width=0.55\textwidth]{figures/income_pct_avgincome.pdf}
-\caption{Change in long-run tax rate from income averaging, by income percentile, 2012--2022.}
+\begin{subfigure}[t]{0.4\textwidth}
+\centering
+\includegraphics[width=\textwidth]{figures/income_pct_avgincome.pdf}
+\caption{Long-run tax rate change, unchanged tax scales.}
 \label{fig:atr_reduction}
+\end{subfigure}
+\hfill
+\begin{subfigure}[t]{0.4\textwidth}
+\centering
+\includegraphics[width=\textwidth]{figures/avg_lr_plot_revneutral.pdf}
+\caption{Revenue-neutral long-run tax rate change.}
+\label{fig:dollar_share}
+\end{subfigure}
+\caption{Long-run tax rate change from income averaging, by income percentile, 2012--2022.}
+\label{fig:atr_rn_reduction}
 \end{figure}
 
+%\begin{figure}[ht]
+%\centering
+%\includegraphics[width=0.55\textwidth]{figures/income_pct_avgincome.pdf}
+%\caption{Change in long-run tax rate from income averaging, by income percentile, 2012--2022.}
+%\label{fig:atr_reduction}
+%\end{figure}
+
+Under a progressive tax system where real tax thresholds remained fixed, any growth or variability in real incomes leads to higher tax rates than a counterfactual where real income is evenly allocated over time. Similarly, a progressive tax system that is only adjusted for bracket creep each year would lead to higher tax rates for those with volatile income or those who earn their income earlier.\footnote{This is an application of Jensen's inequality, where a progressive tax system reflects a convex transformation of incomes.}
+
+Given the non-convex nature of sections of the full tax-transfer scale, especially when the tax system changes over time, not everyone benefits from a direct shift to income averaging. If tax rates are left unchanged, approximated 80\% of taxpayers would have seen their tax liabilities decline. However, if tax rates were increased to make up for the revenue loss due to averaging only 40\% of taxpayers would have seen their tax liabilities decline.
+
+The progressivity of averaging is a surprising result -- given that we would expect those with higher lifetime earnings to take on greater longitudinal income risk. However, this does not mean low income earners are necessarily taking on more risk for four reasons:
+
+\begin{enumerate}
+\item \textbf{Risk may refer to the realisation of a job ladder -- not risk in a job}: A risky investment in human capital may payoff by putting you into a different smooth lifecycle earnings profile -- rather than reflecting variability in earnings through time. In these instances ex-ante risk will not show up in income variability but will be positively associated with income, but this will also not be penalised by a lack of averaging in the tax system.
+\item \textbf{Imperfect estimate of lifetime income}: The income ordering reflects \emph{ten-year} average income. However, a ten-year average will provide a poor approximation for lifecycle income at young and old ages when income growth profiles vary from average aggregate income growth.
+\item \textbf{Family risk sharing through second earner income}: A large portion of low individual income earners are individuals in high income households. As second earner labour supply responds to compensate for large household income shocks \citet{tin2023lifecycle}, such variability would reflect household insurance instead of income risk.\footnote{Specifically, \citet{tin2023lifecycle} find that there is little evidence of a second earner labour supply response to compensate for labour earnings variability, but there is evidence of a second earner response to more extreme/large family income shocks through the third and forth moments of the family income distribution.}
+\item \textbf{Tax rates increase most quickly in the bottom half of the distribution}: The largest increase in marginal tax rates occurs when someone's earnings rise above the tax-free threshold, with marginal increases declining at each bracket. As a result, average tax rates rise most quickly with earnings at lower incomes.
+\end{enumerate}
+
+We investigate these margins further in this section.
+
+Furthermore, the \emph{distribution} of gains from averaging across the income distribution also provides useful insights in Figure \ref{fig:distribution_gains_avg}.
+
+\newpage
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.7\textwidth]{figures/fig2_income_gap_distribution.pdf}
+  \caption{Heterogeneity in tax rate changes from averaging, by income percentile.}
+  \label{fig:distribution_gains_avg}
+\end{figure}
+
+The curve for the median change in tax rates always sits above the mean change in tax rates. This implies that, for every earnings percentile, the median individual will benefit less than the mean line suggests. This is because of the spread of gains from averaging -- with those that gain from averaging tending to see a much sharper drop in tax rates, while the larger group of individuals with smoother income experiencing a smaller increase in tax rates.
+
+The dispersion in tax rate changes is largest for individuals who have low income over the ten-year horizon, with the gap between the P90 and P10 narrowing from 11ppts for the those at the lowest 10\% of ten-year earnings to 5.1ppts for those at the median.
+
+\begin{comment}
 The share of taxpayers who are currently paying \emph{more} than the smooth benchmark exceeds 60 percent across most of the distribution, declining only at the top where volatility sometimes pushes earners \emph{down} brackets (Figure~\ref{fig:betteroff}). Dollar savings are more evenly spread across the distribution due to larger tax bases at the top (Figure~\ref{fig:dollar_share}).
 
 \begin{figure}[ht]
@@ -245,6 +305,7 @@ The share of taxpayers who are currently paying \emph{more} than the smooth benc
 Under a progressive tax system where real tax thresholds remained fixed, any growth or variability in real incomes leads to higher tax rates than a counterfactual where real income is evenly allocated over time. Similarly, a progressive tax system that is only adjusted for bracket creep each year would lead to higher tax rates for those with volatile income or those who earn their income earlier.\footnote{This is an application of Jensen's inequality, where a progressive tax system reflects a convex transformation of incomes.}
 
 However, Figure \ref{fig:betteroff} shows that around 20 percent of individuals would have had a higher average tax liability under averaging than they experienced from the current tax system. This is due to changes in the tax system over this period.
+\end{comment}
 
 \subsection{The volatility penalty has a clear lifecycle dimension}
 
@@ -252,6 +313,7 @@ The gap between observed and benchmark tax rates varies systematically with age 
 
 A symmetric effect appears at the end of the lifecycle: workers approaching retirement pay more relative to the smooth benchmark because their declining incomes in later years would, under smoothing, pull down tax rates in their peak-earning years.
 
+\begin{comment}
 \begin{figure}[ht]
 \centering
 \begin{subfigure}[t]{0.46\textwidth}
@@ -270,26 +332,241 @@ A symmetric effect appears at the end of the lifecycle: workers approaching reti
 \caption{Lifecycle dimension of the volatility penalty, by age and sex, 2012--2022.}
 \label{fig:age_benefit}
 \end{figure}
+\end{comment}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.9\textwidth]{figures/fig2_age_sex_distribution.pdf}
+  \caption{Averaging is a judgement about which variation to ignore.}
+  \label{fig:distribution_gains_avg_agesex}
+\end{figure}
 
 A regression of ATR reduction on demographics confirms this pattern (Appendix Table~\ref{tab:regression}). The largest gains accrue to second earners, unpartnered individuals, and those at either end of the working-age distribution. Women benefit more than men, and the interaction between partnering status and children is quantitatively important.
 
-\newpage
-\subsection{Volatility can be separated into clear types}
+[Lifecycle income orderings of the individual benefit -- out for clearance]
 
-[TO BE COMPLETED]
+\subsection{Volatility can be separated into explained and unexplained components}
+
+The lifecycle earnings relationship can be used to examine the type of income
+variation experienced across different parts of the income distribution. To do
+so, we separate each individual's observed annual income into an
+\emph{explained} component and an \emph{unexplained} component. We estimate the
+following descriptive regression:
+
+\begin{equation}
+y_{it} = \alpha_i + f(a_{it}) + \varepsilon_{it},
+\label{eq:income-components}
+\end{equation}
+
+where \(y_{it}\) is log annual income of individual \(i\) in year \(t\),
+\(\alpha_i\) is an individual fixed effect, \(f(a_{it})\) is a flexible
+function of the individual's age, and \(\varepsilon_{it}\) is the residual
+income component.\footnote{In the results shown individual age fixed effects are used.}
+
+The individual fixed effect captures persistent differences in average income
+across individuals. These differences may reflect relatively stable
+characteristics, such as education, occupation, ability, and other factors
+associated with an individual's long-run earning capacity. The age profile
+captures the systematic evolution of income over the lifecycle that is common
+across individuals.
+
+The explained component of income is defined as the fitted value from
+Equation~\eqref{eq:income-components}:
+
+\begin{equation}
+\widehat{y}_{it}^{E}
+=
+\widehat{\alpha}_{i}
++
+\widehat{f}(a_{it}).
+\label{eq:explained-income}
+\end{equation}
+
+This represents the income predicted for individual \(i\), given their
+persistent average income level and their position in the lifecycle. The
+unexplained component is the corresponding regression residual:
+
+\begin{equation}
+\widehat{y}_{it}^{U}
+=
+y_{it}
+-
+\widehat{y}_{it}^{E}
+=
+\widehat{\varepsilon}_{it}.
+\label{eq:unexplained-income}
+\end{equation}
+
+Observed income can therefore be expressed as the sum of its explained and
+unexplained components.
+
+Comparing variation in observed income with variation in \(\widehat{y}_{it}^{U}\) indicates how much income instability remains after persistent individual differences and predictable lifecycle movements have been removed. Examining this residual variation across the income distribution can also help distinguish between volatility arising from systematic income profiles and volatility arising from individual-specific deviations from those profiles.
+
+Because the regression is estimated in log income, both the fitted and unexplained components are measured in log points rather than dollars. The residual can be interpreted approximately as the percentage deviation of observed income from its predicted level.
+
+This decomposition is descriptive rather than causal. In particular, the unexplained component may capture genuinely transitory income shocks, as well as time varying systematic factors that are not captured by the age profile or the individual fixed effect.
+
+The unexplained component is the deviation from the smooth expected path based on an individuals average earnings and the typical lifecycle earnings profile across the population. As a result, this provides an approximation to the volatility that a policy maker may want to smooth if they did not want to average \emph{lifecycle effects} but intended to smooth income volatility associated with transitions/shocks and income timing.
+
+[Comparison of volatility across the income distribution for this decomposition - being cleared]
+
+
+
 
 \subsection{Distributions under alternative forms of averaging}
 
-[TO BE COMPLETED]
+As discussed in Section 5, the application of income averaging may involve quite different rules that allocate income in different ways. The primary ways of splitting this income differently is an adjustment for growth (either in average prices or incomes) or age.
 
+Prior results assumed averaging that removes average income growth. This involves taking total income over ten years for each individual, and then allocating it across years such that annual income grows at the same rate as aggregate income growth. Such an allocation would be \emph{distributionally neutral} in the face of economic growth and would be taxed the same way in each year in a tax-system that fully allows for bracket creep.
+
+Definitionally, let
+
+\[
+Y_i = \sum_{t=1}^{T} y_{it}
+\]
+
+denote individual \(i\)'s total observed income over the \(T\)-year period.
+The smoothed income allocation is assumed to grow at the common annual rate
+\(g\), such that
+
+\[
+\widetilde{y}_{it} = c_i(1+g)^{t-1},
+\]
+
+where \(c_i\) is an individual-specific scaling factor reflecting the income allocated in the first year. Requiring the allocation to preserve the individual's total income implies:
+
+\[
+\sum_{t=1}^{T}\widetilde{y}_{it}
+=
+c_i\sum_{t=1}^{T}(1+g)^{t-1}
+=
+Y_i.
+\]
+
+It follows that
+
+\[
+c_i
+=
+\frac{Y_i}
+{\displaystyle\sum_{t=1}^{T}(1+g)^{t-1}},
+\]
+
+and therefore
+
+\[
+\widetilde{y}_{it}
+=
+Y_i
+\frac{(1+g)^{t-1}}
+{\displaystyle\sum_{s=1}^{T}(1+g)^{s-1}}.
+\]
+
+For \(g \neq 0\), this is equivalently
+
+\[
+\widetilde{y}_{it}
+=
+Y_i
+\frac{g(1+g)^{t-1}}
+{(1+g)^T-1}.
+\]
+
+By construction,
+
+\[
+\sum_{t=1}^{T}\widetilde{y}_{it}=Y_i
+\]
+
+and
+
+\[
+\frac{\widetilde{y}_{i,t+1}}
+{\widetilde{y}_{it}}
+=
+1+g.
+\]
+
+The procedure therefore preserves each individual's total income while removing individual-specific fluctuations around a smooth income path that grows at the assumed average rate \(g\).
+
+This is not the same as estimating a present value flow of $c$ in each year given a discount rate $g$ -- as this would involve adjusting the value of $Y$ to reflect the value of the time related to when the income is generated.
+
+Along with this way of allocating income there are three alternatives that we consider for allocating the same $Y$.
+
+\begin{enumerate}
+\item \textbf{Equal nominal income allocation}: This allocation is simply $Y/10$ for each year -- sharing a fixed share of nominal total earnings in each year. This approach mirrors the application of averaging in the tax system.
+\item \textbf{Equal real income allocation}: This allocation keeps the real value of $c$ fixed over time. This is estimated by replacing $g$ with the inflation rate ($\pi$) in the above allocation rule.
+\item \textbf{Age-adjusted income allocation}: This assesses tax liabilities on an individuals predicted income -- given their personal average income and their age. Although this is a less practical base, it is closer to the dynamic tax discussed in \citet{FarhiWerning2013}.
+\end{enumerate}
+
+These allocations change little about the relative benefits of averaging across the income distribution. However, they do significantly change the lifecycle changes in tax rates -- with both nominal and lifecycle smoothing involving a smaller tax rate reduction for young Australian's, given the sharper lifecycle increase in earnings over these ten-years.
+
+\newpage
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.45\textwidth]{figures/avg_income_pct_4def.pdf}
+  \caption{Averaging method similar across the income distribution.}
+  \label{fig:distribution_gains_avg_agesex}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.65\textwidth]{figures/avg_age_pct_4def.pdf}
+  \caption{Averaging method changes age profiles.}
+  \label{fig:distribution_gains_avg_agesex}
+\end{figure}
+
+\subsection{Households and averaging}
+
+As Australia has an individual based tax system we have focused on personal income, and personal income averaging, in the sections above. However, work and consumption choices are made at a broader family level. For that reason, understanding the role of families is important for interpreting the implications of income averaging.
+
+[Insert insights on households -- waiting for clearance]
+
+\subsection{Contribution of varying tax brackets}
+
+If the tax system was flat -- with a single tax rate irrespective of income -- then income averaging would be irrelevant. This is because the tax rate on volatile income and constant income would always be the same.
+
+However, it is unclear what element of the tax scale is most important for generating differential tax treatment. To investigate this we have estimated tax liabilities over this period if different parts of the progressive tax system were \emph{removed} and overall tax rates were adjusted to ensure revenue neutrality.
+
+[Insert insights on the tax scale and progression -- waiting for clearance]
+
+\begin{comment}
 \subsection{The trade-off between lifecycle vertical and horizontal equity}
 
-[TO BE COMPLETED]
+A progressive scale in a year will generate greater variability in those with a similar lifecycle income but with ex-post in variabilty in income. 
 
+The idea is to extend standard decompositions of the redistributive effect of the tax system (e.g. Jenkin and Herault, 2023) into a model based on lifecycle income -- rather than static decompositions. Compare the pre and post tax distribution to distributions including a fixed real system/other types of income averaging.
+
+Simulations to calculate this are in progress.
+
+The simulations are as follows. First calculate the Kakwani index on "lifetime income" amounts, based on a measure of pre-tax and post-tax income (with a fixed ordering). There will then be a residual between the difference in this from the pre-tax Gini coefficient relative to the post-tax Gini (the redistributive effect).  This is the standard AJL decomposition based on lifetime income instead of annual assessment.
+
+The residual reflects reranking, but the scale of the reranking may have differential implications. The standard Creedy and 
+
+[TO BE COMPLETED]
+\end{comment}
 % =====================================================================
 \section{Discussion and Next Steps}
 
-The findings documented above raise several questions that we intend to pursue in subsequent work. First, we aim to decompose individual income volatility into its component sources (lifecycle progression, voluntary transitions, involuntary shocks, and income composition) and quantify each channel's contribution to observed tax heterogeneity. This will allow us to distinguish the share of heterogeneity that reflects genuine insurance provision from the share that represents an unintended penalty on foreseeable lifecycle patterns.
+This paper examines how the annual assessment of income under a progressive tax system generates differences in long-run tax rates among individuals with similar income over time. Using longitudinal population tax records, we document substantial dispersion in long-run average tax rates and show that the sources of this dispersion differ markedly across the income distribution.
+
+At lower incomes, variation in the timing of income is the dominant source of tax-rate heterogeneity. Relatively modest movements in and out of employment, or above and below the tax-free threshold, can generate substantially different lifetime tax liabilities for individuals with similar total income. At the top
+of the distribution, capital gains treatment and deductions account for a larger share of the observed variation.
+
+Comparing observed tax liabilities with counterfactual liabilities calculated after smoothing each individual's income across the period shows that annual assessment generally raises the tax paid by individuals with volatile income. Under the existing tax rates, approximately 80\% of individuals would pay less tax under the averaged-income benchmark. The average reduction is largest among lower-income individuals, exceeding 3 percentage points for some parts of the distribution. 
+
+When the reform is made revenue neutral by increasing all marginal tax rates by approximately 2 percentage points, the proportion of individuals receiving a tax reduction falls to around 40\%. The remaining gains are concentrated in the lower half of the long-run income distribution, while individuals in the upper half generally pay more. This result reflects the larger benefit that lower-income individuals receive from smoothing -- or conversely the greater penalty lower income earners face from the interaction of progressivity and annual tax assessment -- rather than progressivity in the revenue-neutral adjustment itself.
+
+There is also substantial heterogeneity within each long-run income group. The mean effect of averaging is partly driven by a smaller group of individuals who experience large reductions in tax, while the median individual generally benefits less. The dispersion in these effects is especially large at the bottom of the income distribution. The effects also vary over the lifecycle, with particularly large differences among younger individuals and those approaching retirement, although variation among individuals of the same age
+is considerably larger than the average differences across ages.
+
+More generally, the exercise demonstrates that income averaging is not a neutral operation. A constant nominal-income benchmark, a constant real-income benchmark, an allocation growing with average income, and a
+lifecycle-adjusted allocation each remove different components of observed income variation. These alternatives generate broadly similar conclusions about where the gains from averaging occur across the income distribution, but can produce materially different patterns by age. Consequently, the measured tax difference should not be interpreted entirely as a penalty on income risk. It combines predictable lifecycle movements, voluntary and involuntary labour-force transitions, aggregate income growth, and the timing
+of capital gains and other variable income.
+
+The central finding is therefore not simply that volatility raises tax liabilities under a progressive annual tax schedule. Rather, annual assessment creates economically meaningful differences in lifetime tax treatment, the sources and incidence of which vary across the income distribution. Evaluating these differences requires an explicit judgement about which income paths should be regarded as equivalent and which forms of income variation the tax system should insure, accommodate, or leave subject to annual assessment.
+
+These findings raise several questions that we intend to pursue in subsequent work. First, we aim to decompose individual income volatility into its component sources (lifecycle progression, voluntary transitions, involuntary shocks, and income composition) and quantify each channel's contribution to observed tax heterogeneity. This will allow us to distinguish the share of heterogeneity that reflects genuine insurance provision from the share that represents an unintended penalty on foreseeable lifecycle patterns.
 
 Second, we will investigate a richer set of definitions of horizontal and vertical equity based on additional counterfactuals. This will allow us to decompose the results \emph{over time} to access the relative role of \emph{income growth} and \emph{income variability}, alongside the related response of the tax system to inflation and income growth. The results in this abstract view horizontal inequity as differential tax rates for individuals with the same real income irrespective of the time period. However, in a world with income growth this would imply rising average tax rates. Instead considering individuals position in the income distribution would allow us to more deeply consider intra-personal and inter-generational distributional issues.
 
